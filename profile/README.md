@@ -62,11 +62,11 @@ en un proceso aparte y con límites de tamaño, tiempo y memoria.
 
 ## El equipo
 
-<table>
+<table align="center">
 <tr>
-<td align="center" width="33%"><a href="https://github.com/Rotver"><img src="https://github.com/Rotver.png?size=160" width="80" alt="Avatar de Alejandro"><br><b>Alejandro</b></a><br><sub>Product Owner</sub><br><sub>Frontend y accesibilidad</sub></td>
-<td align="center" width="33%"><a href="https://github.com/Kilichi"><img src="https://github.com/Kilichi.png?size=160" width="80" alt="Avatar de Jose"><br><b>Jose</b></a><br><sub>Scrum Master</sub><br><sub>Motor de análisis e integración</sub></td>
-<td align="center" width="33%"><a href="https://github.com/IbaiHdez"><img src="https://github.com/IbaiHdez.png?size=160" width="80" alt="Avatar de Ibai"><br><b>Ibai</b></a><br><sub>Desarrollo</sub><br><sub>Backend y base de datos</sub></td>
+<td align="center" width="280"><br><a href="https://github.com/Rotver"><img src="https://github.com/Rotver.png?size=160" width="80" alt="Avatar de Alejandro"><br><br><b>Alejandro</b></a><br><sub>Product Owner</sub><br><br><sub>Frontend y accesibilidad</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/Kilichi"><img src="https://github.com/Kilichi.png?size=160" width="80" alt="Avatar de Jose"><br><br><b>Jose</b></a><br><sub>Scrum Master</sub><br><br><sub>Motor de análisis e integración</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/IbaiHdez"><img src="https://github.com/IbaiHdez.png?size=160" width="80" alt="Avatar de Ibai"><br><br><b>Ibai</b></a><br><sub>Desarrollo</sub><br><br><sub>Backend y base de datos</sub><br><br></td>
 </tr>
 </table>
 
