@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="SPICENODE: análisis estático de proyectos web">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191617"/><stop offset=".65" stop-color="#2a0f15"/><stop offset="1" stop-color="#b81d33"/></linearGradient>
+    <linearGradient id="red" x1="12" y1="40" x2="58" y2="76" gradientUnits="userSpaceOnUse"><stop stop-color="#F87171"/><stop offset="1" stop-color="#EF4444"/></linearGradient>
+    <linearGradient id="fold" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="#E5E7EB"/><stop offset="1" stop-color="#4B5563"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <g stroke="#F87171" stroke-opacity=".35" stroke-width="2" fill="#F87171">
+    <path d="M880 90 980 150 1100 80M980 150 1010 260 1130 220M980 150 870 240 1010 260M1100 80 1130 220" fill="none"/>
+    <circle cx="880" cy="90" r="7"/><circle cx="980" cy="150" r="13"/><circle cx="1100" cy="80" r="9"/><circle cx="1010" cy="260" r="8"/><circle cx="1130" cy="220" r="11"/><circle cx="870" cy="240" r="6"/>
+  </g>
+  <g transform="translate(90 80) scale(2.5)">
+    <path d="M54 3 15 25C6 30 6 39 15 44l24 14 15-9-28-17 28-16V3Z" fill="url(#fold)"/>
+    <path d="m39 43 15 9c10 6 10 17 0 22L12 79l27-15-13-8 13-13Z" fill="url(#red)"/>
+    <path d="m8 57 6-3v17l-6 3V57Zm10-6 6-3v17l-6 3V51Zm10-6 6-3v17l-6 3V45Z" fill="#EF4444"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="290" y="185" font-size="82" font-weight="800" fill="#fff" letter-spacing="2">SPICE<tspan fill="#F87171">NODE</tspan></text>
+    <text x="294" y="232" font-size="26" fill="#f5c7cd">Entiende tu proyecto sin ejecutarlo</text>
+  </g>
+</svg>
