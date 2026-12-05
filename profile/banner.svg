@@ -9,7 +9,6 @@
     @keyframes pulse{50%{transform:scale(1.5);opacity:.6}}
     @keyframes float{50%{transform:translateY(-10px)}}
     @keyframes scan{from{transform:translateX(-300px)}60%,to{transform:translateX(1300px)}}
-    @media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}
   </style>
   <defs>
     <linearGradient id="beam"><stop stop-color="#F87171" stop-opacity="0"/><stop offset=".5" stop-color="#F87171" stop-opacity=".22"/><stop offset="1" stop-color="#F87171" stop-opacity="0"/></linearGradient>
