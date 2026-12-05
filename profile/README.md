@@ -64,9 +64,9 @@ en un proceso aparte y con límites de tamaño, tiempo y memoria.
 
 <table align="center">
 <tr>
-<td align="center" width="280"><br><a href="https://github.com/Rotver"><img src="https://github.com/Rotver.png?size=160" width="80" alt="Avatar de Alejandro"><br><br><b>Alejandro</b></a><br><sub>Product Owner</sub><br><br><sub>Frontend y accesibilidad</sub><br><br></td>
-<td align="center" width="280"><br><a href="https://github.com/Kilichi"><img src="https://github.com/Kilichi.png?size=160" width="80" alt="Avatar de Jose"><br><br><b>Jose</b></a><br><sub>Scrum Master</sub><br><br><sub>Motor de análisis e integración</sub><br><br></td>
-<td align="center" width="280"><br><a href="https://github.com/IbaiHdez"><img src="https://github.com/IbaiHdez.png?size=160" width="80" alt="Avatar de Ibai"><br><br><b>Ibai</b></a><br><sub>Desarrollo</sub><br><br><sub>Backend y base de datos</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/Rotver"><img src="./avatar-rotver.svg" width="80" alt="Avatar de Alejandro"><br><br><b>Alejandro</b></a><br><sub>Product Owner</sub><br><br><sub>Frontend y accesibilidad</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/Kilichi"><img src="./avatar-kilichi.svg" width="80" alt="Avatar de Jose"><br><br><b>Jose</b></a><br><sub>Scrum Master</sub><br><br><sub>Motor de análisis e integración</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/IbaiHdez"><img src="./avatar-ibaihdez.svg" width="80" alt="Avatar de Ibai"><br><br><b>Ibai</b></a><br><sub>Desarrollo</sub><br><br><sub>Backend y base de datos</sub><br><br></td>
 </tr>
 </table>
 
