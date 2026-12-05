@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="SPICENODE: entiende tu proyecto sin ejecutarlo" width="100%">
+<img src="./banner-animado.svg" alt="SPICENODE: entiende tu proyecto sin ejecutarlo" width="100%">
 
 ### Sube un ZIP. Mira cómo está construido. Descubre qué mejorar.
 
