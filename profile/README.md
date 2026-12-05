@@ -60,6 +60,18 @@ en un proceso aparte y con límites de tamaño, tiempo y memoria.
 - Almacenamiento privado y aislamiento por propietario.
 - Resultados validados contra un contrato antes de guardarse.
 
+## El equipo
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/Rotver"><img src="https://github.com/Rotver.png?size=200" width="100" alt="Avatar de Alejandro"><br><b>Alejandro</b></a><br><sub>Product Owner</sub><br><br>Frontend, accesibilidad y diseño móvil</td>
+<td align="center" width="33%"><a href="https://github.com/Kilichi"><img src="https://github.com/Kilichi.png?size=200" width="100" alt="Avatar de Jose"><br><b>Jose</b></a><br><sub>Scrum Master</sub><br><br>Motor de análisis en Python e integración</td>
+<td align="center" width="33%"><a href="https://github.com/IbaiHdez"><img src="https://github.com/IbaiHdez.png?size=200" width="100" alt="Avatar de Ibai"><br><b>Ibai</b></a><br><sub>Desarrollo</sub><br><br>Backend, autenticación, base de datos y worker</td>
+</tr>
+</table>
+
+Trabajamos con Scrum: todos programamos, revisamos y probamos.
+
 ## Estado
 
 En desarrollo activo. Las métricas de imágenes, la medición de rendimiento en
